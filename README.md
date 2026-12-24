@@ -1,2 +1,2 @@
 # Ecommerce-Website-Products-Section
-Ecommerce Website Products Section Project
+A responsive e-commerce website featuring a product section with attractive product images, details, pricing, and a user-friendly shopping interface.
